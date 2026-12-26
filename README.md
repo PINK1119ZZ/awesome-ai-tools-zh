@@ -122,6 +122,7 @@
 - [Helicone](https://www.helicone.ai/) — LLM API 監控代理
 - [PromptLayer](https://promptlayer.com/) — Prompt 版本管理
 - [Vellum](https://www.vellum.ai/) — Prompt + workflow 平台
+- [数卡星球 Shuka Planet](https://shukaplanet.com/) — AI 订阅价格对比工具：以人民币横向比较 ChatGPT Plus / Claude / Gemini / Grok 各商家报价、质保口径与核价日期
 
 ---
 
